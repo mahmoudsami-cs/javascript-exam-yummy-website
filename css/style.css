@@ -1,0 +1,72 @@
+/* Global */
+:root {
+  --white-color: #f9f6f6;
+  --black-color: #0d0d0d;
+}
+
+body {
+  background-color: var(--black-color);
+  color: var(--white-color) !important;
+}
+
+i {
+  cursor: pointer;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Loading CSS Starts */
+.loading-screen {
+  z-index: 999;
+  display: flex;
+}
+
+.inner-loading-screen {
+  position: absolute;
+  z-index: 9;
+  background-color: var(--black-color);
+  display: flex;
+}
+/* Loading CSS Ends */
+
+/* Navbar CSS Starts */
+.horizontal-nav {
+  z-index: 99;
+}
+
+.link-nav {
+  background-color: var(--black-color);
+}
+
+.logo {
+  width: 50px;
+}
+/* Navbar CSS Ends */
+
+/* Search CSS Starts */
+.form-control::placeholder {
+  color: grey;
+}
+/* Search CSS Ends */
+
+/* Meal CSS Starts */
+.meal-layer {
+  width: 100%;
+  height: 100%;
+  background-color: #f9f6f6ca;
+  top: 100%;
+  transition: 1s;
+}
+
+.meal:hover .meal-layer {
+  top: 0;
+}
+/* Meal CSS Ends */
+
+/* Contact CSS Starts */
+.alert {
+  width: fit-content;
+}
+/* Contact CSS Ends */
